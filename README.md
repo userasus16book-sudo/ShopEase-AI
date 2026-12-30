@@ -150,7 +150,7 @@ It successfully retrieved relevant information and avoided inventing unavailable
 
 ## Deployment
 
-Live Application: To be added after deployment.
+Live Application: https://shopease-ai-uxe5ujch2rnlxss38rcff6.streamlit.app/
 
 ## GitHub Repository
 
