@@ -98,10 +98,23 @@ if "messages" not in st.session_state:
 
 
 # Display previous messages
+
+
 for message in st.session_state.messages:
 
     with st.chat_message(message["role"]):
-        st.write(message["content"])
+
+        if message["role"] == "assistant":
+            st.markdown(
+                f"<div style='color: #1E3A8A; font-weight: 500;'>"
+                f"{message['content']}"
+                f"</div>",
+                unsafe_allow_html=True
+            )
+        else:
+            st.write(message["content"])
+
+
 
 
 # Chat input
